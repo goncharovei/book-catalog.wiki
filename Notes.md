@@ -3,7 +3,7 @@
 ### Token API
 
 To get a Token, you need to log in to the publisher's cabinet using the "Login" link and click on the "Refresh" button.<br>
-To log in, you can use any email from the generated publisher seed and the publisher's default password.
+To log in, you can use any email from the generated publishers (db:seed) and the publisher's default password from ".env" file.
 
 ### Frontend
 

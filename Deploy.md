@@ -8,8 +8,8 @@ Need to execute next steps.
 5. `copy .env.example .env`
 6. `php artisan key:generate`
 7. Create MySQL Database.
-8. Edit ".env" file. Don't forget to set PUBLISHER_DEFAULT_PASSWORD and APP_ADMIN_EMAIL parameters.
+8. Edit ".env" file. Don't forget to set PUBLISHER_DEFAULT_PASSWORD.
 9. `php artisan migrate`
-10. `php artisan db:seed`. Repeat as many times as necessary.
+10. `php artisan db:seed`
 11. `php artisan test`
 12. `php artisan dusk`
