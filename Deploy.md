@@ -11,5 +11,6 @@ Need to execute next steps.
 8. Edit ".env" file. Don't forget to set PUBLISHER_DEFAULT_PASSWORD.
 9. `php artisan migrate`
 10. `php artisan db:seed`
-11. `php artisan test`
-12. `php artisan dusk`
+11. `php artisan dusk:chrome-driver --detect`
+12. `php artisan test`
+13. `php artisan dusk`
