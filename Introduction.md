@@ -1,8 +1,8 @@
-# Catalog of books
+## Catalog of books
 
 This is an aggregator project for publishers selling books.
 
-## Structure
+### Structure
 
 The implementation is done using Modular and Service Oriented architectures.<br>
 The main entities are the Publisher and Book.<br>
