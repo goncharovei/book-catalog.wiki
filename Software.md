@@ -7,6 +7,7 @@ The project uses:
 - Laravel UI 4.6
 - Laravel Sanctum 4
 - Swagger UI Latest, OpenAPI Specification 3.1
+- Node Package Manager 10.9
 - Bootstrap 5.3
 - jQuery 3.7
 - DataTables 2.2

@@ -1,5 +1,10 @@
 ## Notes
 
+### Token API
+
+To get a Token, you need to log in to the publisher's cabinet using the "Login" link and click on the "Refresh" button.<br>
+To log in, you can use any email from the generated publisher seed and the publisher's default password.
+
 ### Frontend
 
 There are global and page-specific css and js files.
@@ -9,7 +14,7 @@ The Global files:
 - `resources/js/app.js`.
 
 The Page-specific: 
-- `resources/pages/#name#>/script.js `
+- `resources/pages/#name#/script.js `
 - `resources/pages/#name#/style.css`.
 
 Assembly and connection is done using the Vite.
