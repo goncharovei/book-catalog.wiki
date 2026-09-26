@@ -6,7 +6,6 @@ Run the following steps to deploy the project using Docker.
 3. `docker compose up -d --build`
 4. Edit ".env" file. Don't forget to set PUBLISHER_DEFAULT_PASSWORD.
 5. `php artisan db:seed`
-6. `php artisan dusk:chrome-driver --detect`
 
 Open the application: http://localhost:8080  
 Open the API documentation: http://localhost:8080/swagger 
@@ -44,5 +43,4 @@ Need to execute next steps.
 8. Edit ".env" file. Don't forget to set PUBLISHER_DEFAULT_PASSWORD.
 9. `php artisan migrate`
 10. `php artisan db:seed`
-11. `php artisan dusk:chrome-driver --detect`
 
