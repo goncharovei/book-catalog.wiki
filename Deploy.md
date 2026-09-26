@@ -8,6 +8,15 @@ Run the following steps to deploy the project using Docker.
 5. `php artisan db:seed`
 6. `php artisan dusk:chrome-driver --detect`
 
+Open the application: http://localhost:8080
+
+Useful commands
+
+```bash
+docker compose up -d          # start the stack
+docker compose down           # stop and remove containers
+docker compose logs -f app    # follow application logs
+```
 
 ## Traditional Deployment
 
