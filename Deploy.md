@@ -4,13 +4,10 @@ Run the following steps to deploy the project using Docker.
 1. `git clone https://github.com/goncharovei/book-catalog.git`
 2. `cd book-catalog`
 3. `docker compose up -d --build`
-On the first run the entrypoint script automatically:
- 3.1. creates src/.env from src/.env.example
- 3.2. installs composer dependencies
- 3.3. installs npm dependencies and builds frontend assets
- 3.4. generates APP_KEY
- 3.5. runs migrations
- 3.6. fixes permissions
+4. Edit ".env" file. Don't forget to set PUBLISHER_DEFAULT_PASSWORD.
+5. `php artisan db:seed`
+6. `php artisan dusk:chrome-driver --detect`
+
 
 ## Traditional Deployment
 
