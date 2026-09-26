@@ -35,7 +35,8 @@ Need to execute next steps.
 
 ## Makefile
 
-Common commands are wrapped in a `Makefile`. Run `make help` to see the full list.
+Common commands are wrapped in a `Makefile`.  
+Run `make help` to see the full list.
 
 ```bash
 make help           # list all commands
