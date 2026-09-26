@@ -1,5 +1,3 @@
-## Software
-
 The project uses:
 - PHP 8.2
 - MySQL 8.2
