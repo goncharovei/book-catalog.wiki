@@ -10,7 +10,7 @@ Run the following steps to deploy the project using Docker.
 
 Open the application: http://localhost:8080
 
-Useful commands
+Useful commands:
 
 ```bash
 docker compose up -d          # start the stack
