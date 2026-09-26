@@ -1,4 +1,8 @@
-## Deploy
+## Docker-based Deployment
+
+
+
+## Traditional Deployment
 
 Need to execute next steps. 
 1. `git clone https://github.com/goncharovei/book-catalog.git`
