@@ -4,6 +4,6 @@ Run them inside the `app` container:
 
 `docker compose exec app php artisan test`
 
-Run without Docker, from src folder:
+Run without Docker, from the `src` folder (after running the standard setup):
 
 `php artisan test`
