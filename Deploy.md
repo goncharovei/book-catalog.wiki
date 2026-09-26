@@ -23,5 +23,3 @@ Need to execute next steps.
 9. `php artisan migrate`
 10. `php artisan db:seed`
 11. `php artisan dusk:chrome-driver --detect`
-12. `php artisan test`
-13. `php artisan dusk`
