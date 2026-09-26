@@ -18,6 +18,18 @@ docker compose down           # stop and remove containers
 docker compose logs -f app    # follow application logs
 ```
 
+### Makefile
+
+Common commands are wrapped in a `Makefile`.  
+Run `make help` to see the full list.
+
+`make help           # list all commands`  
+`make up             # start the stack`  
+`make down           # stop the stack`  
+`make test           # run PHPUnit`  
+`...`  
+
+
 ## Traditional Deployment
 
 Need to execute next steps. 
@@ -32,17 +44,4 @@ Need to execute next steps.
 9. `php artisan migrate`
 10. `php artisan db:seed`
 11. `php artisan dusk:chrome-driver --detect`
-
-## Makefile
-
-Common commands are wrapped in a `Makefile`.  
-Run `make help` to see the full list.
-
-```bash
-make help           # list all commands
-make up             # start the stack
-make down           # stop the stack
-make test           # run PHPUnit
-...
-
 
