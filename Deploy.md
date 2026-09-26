@@ -9,6 +9,7 @@ Run the following steps to deploy the project using Docker.
 6. `php artisan dusk:chrome-driver --detect`
 
 Open the application: http://localhost:8080
+Open the API documentation: http://localhost:8080/swagger 
 
 Useful commands:
 
