@@ -1,5 +1,3 @@
-## Notes
-
 ### Token API
 
 To get a Token, you need to log in to the publisher's cabinet using the "Login" link and click on the "Refresh" button.<br>
